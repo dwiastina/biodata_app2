@@ -1,0 +1,12 @@
+// Dari Halaman Utama ke Halaman Detail
+ElevatedButton(
+  onPressed: () {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => DetailScreen(), // Ganti dengan nama halaman tujuan
+      ),
+    );
+  },
+  child: const Text('Buka Halaman Detail'),
+)
