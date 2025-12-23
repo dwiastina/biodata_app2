@@ -58,7 +58,7 @@ flutter:
   # DEKLARASI ASSET
   assets:
     # Path yang sesuai dengan folder 'asset/image' di root proyek Anda.
-    - assets/farhan.jpg
+    - assets/dwi.jpeg
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

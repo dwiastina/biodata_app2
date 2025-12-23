@@ -49,9 +49,9 @@ class ModernProfileScreen extends StatelessWidget {
   const ModernProfileScreen({super.key});
 
   // Data Biodata
-  final String nama = "M. farhan c";
-  final String nim = "701230079";
-  final String hobi = "sepakbola, Olahraga, dan Coding";
+  final String nama = "dwi astina";
+  final String nim = "701230030";
+  final String hobi = "membaca, Olahraga, dan Coding";
   final List<String> keahlian = const [
     "Flutter",
     "Dart",
@@ -292,7 +292,7 @@ class ModernProfileScreen extends StatelessWidget {
                         shape: BoxShape.circle,
                         border: Border.all(color: Colors.white, width: 3),
                         image: const DecorationImage(
-                          image: AssetImage('assets/farhan.jpg'),
+                          image: AssetImage('assets/dwi.jpeg'),
                           fit: BoxFit.cover,
                         ),
                         boxShadow: const [
@@ -302,7 +302,7 @@ class ModernProfileScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 10),
                     const Text(
-                      "M.farhan c - Sistem Informasi",
+                      "Dwi astina - Sistem Informasi",
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: 18,
